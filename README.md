@@ -112,6 +112,7 @@
 | CodeScanGPT                                                  | 基于 GPT 和 OpenAI API 构建的实验性静态应用程序安全测试 （SAST） 扫描程序。 | [CodeScanGPT](https://github.com/chasepd/CodeScanGPT)        |
 | Application of Large Language Models to DDoS Attack Detection | 用于分析大型语言模型在 DDoS 攻击检测中的应用的源代码和数据集 | [Application of Large Language Models to DDoS Attack Detection](https://github.com/ANRGUSC/llm_cybersecurity) |
 | EmbedGuard                                                   | Cross-layer detection and provenance attestation for adversarial embedding attacks in RAG systems. Defends against adversarial embeddings injected into the retrieval corpus to manipulate LLM behavior. MIT-licensed, IJCESEN 2026 paper.    | [EmbedGuard](https://github.com/neerazz/embedguard)<br />[Paper: IJCESEN 2026](https://doi.org/10.22399/ijcesen.4869) |
+| Kekkai-AI | 开源自托管 AI 护栏引擎（Go 编写，单一静态二进制）。对 LLM 工具调用做确定性检查（工具白名单、收件人域名、金额上限、SQL 只读），日本个人编号（マイナンバー）等 PII 检测，可选本地 LLM 语义判定与人工审批（HITL）。只返回判定结果（ALLOW / BLOCK / HUMAN_REVIEW），执行由调用方负责。默认配置无模型、零外联流量，审计日志为哈希链防篡改。 | [kekkai-ai](https://github.com/Shineos/kekkai-ai) |
 
 
 
