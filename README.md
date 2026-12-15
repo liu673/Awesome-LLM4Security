@@ -112,6 +112,7 @@
 | CodeScanGPT                                                  | 基于 GPT 和 OpenAI API 构建的实验性静态应用程序安全测试 （SAST） 扫描程序。 | [CodeScanGPT](https://github.com/chasepd/CodeScanGPT)        |
 | Application of Large Language Models to DDoS Attack Detection | 用于分析大型语言模型在 DDoS 攻击检测中的应用的源代码和数据集 | [Application of Large Language Models to DDoS Attack Detection](https://github.com/ANRGUSC/llm_cybersecurity) |
 | EmbedGuard                                                   | Cross-layer detection and provenance attestation for adversarial embedding attacks in RAG systems. Defends against adversarial embeddings injected into the retrieval corpus to manipulate LLM behavior. MIT-licensed, IJCESEN 2026 paper.    | [EmbedGuard](https://github.com/neerazz/embedguard)<br />[Paper: IJCESEN 2026](https://doi.org/10.22399/ijcesen.4869) |
+| QuorumProof Verify | MIT 开源离线验证器，用于验证 AI 智能体与发布流水线的确定性 SHA-256（纯标准库）与可选 Ed25519 证据包，并检测 .NET 与 SQL Server 舍入漂移；附带免费公开只读 MCP 端点 (`quorumproof.com/mcp`) | [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) |
 
 
 
