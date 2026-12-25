@@ -32,6 +32,7 @@
 | Dark-Moon                                                    | 自主式 AI 渗透测试平台，覆盖 Web、云、Active Directory、Kubernetes 与 API，采用按技术栈划分的进攻型子智能体，为每个漏洞提供可复现的证据链；模型无关，针对 Claude Opus 调优。 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)           |
 | Shannon                                                      | Shannon 是一款能够提供实际漏洞利用的 AI 渗透测试工具，而不仅仅是发出警报。在无提示、源感知的 XBOW 基准测试中达到了 96.15%的成功率。 | [shannon](https://github.com/KeygraphHQ/shannon)             |
 | LLMVault                                                    | 面向 OWASP LLM Top 10 2025 的 CTF 风格 LLM 安全训练靶场，包含 Prompt Injection、RAG 安全、Agent 安全和 GenAI 渗透测试等实验。 | [LLMVault](https://github.com/CyberSunil/LLMVault) |
+| AgentVault | MIT 开源隔离式 AI 智能体运行时，内置 9 类工具（Bash、Browser、Database、Email、Calendar、GitHub、HTTP、File、Python），可结合 NyxSynth MCP 实施工具边界隔离与消费上限控制。 | [AgentVault](https://github.com/ofraMesseJ/AgentVault) |
 | Decepticon : Vibe Hacking Agent                              | 基于自主多智能体红队测试服务，利用 AI agents在攻击者自动化它们之前自动化红队测试 | [Decepticon](https://github.com/PurpleAILAB/Decepticon)      |
 | Awesome_GPT_Super_PromptingChatGPT                           | 越狱提示词、GPT 智能体提示词、提示词注入及保护。ChatGPT越狱、GPT助理提示泄漏、LLM提示安全性、超级Prompt、黑客Prompt、安全Prompt | [Awesome_GPT_Super_Prompting](https://github.com/CyberAlbSecOP/Awesome_GPT_Super_Prompting) |
 | Agentic Security                                             | 开源 AgenticLLM漏洞扫描器（安全扫描工具）。可定制的规则集或基于代理的攻击，全面的模糊测试适用于任何LLMs。 | [Agentic Security](https://github.com/msoedov/agentic_security) |
